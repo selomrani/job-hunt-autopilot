@@ -1,0 +1,21 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Africa/Casablanca 0 12 * * *",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "Follow the job-search and job-tracker skills in this workspace. Read Applications!B2:C200 from Google Sheet 10Nw2tlbCdRD4oaH6GRRftrAsFyVsQoeE-fvEEDpWtWw to avoid duplicates. Search stagiaires.ma and Gmail job alerts for new junior/entry-level AI, Data, and Full Stack offers posted in the last 24 hours. Email a concise Markdown digest of the best new matches to elomranisoufyan@gmail.com using gmail mutate send (or create-draft if unattended mode blocks send)."
+  ],
+  "restart_policy": "always",
+  "display_name": "Daily Job Search Digest",
+  "description": "Every day at 12:00 PM (Africa/Casablanca), finds new AI & Full Stack offers not yet in the tracker and emails a curated digest.",
+  "agent_permissions": {
+    "access_grants": [
+      "command(gsheets readonly read)",
+      "command(gmail readonly search)",
+      "command(gmail mutate send)",
+      "command(gmail mutate create-draft)"
+    ]
+  }
+}

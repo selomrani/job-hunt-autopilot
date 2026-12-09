@@ -1,0 +1,21 @@
+{
+  "columns": [
+    "#",
+    "Offer Title",
+    "Company",
+    "Offer Type",
+    "Domain",
+    "Platform",
+    "Status",
+    "City",
+    "Date Applied",
+    "Summary / Key Stack & Mission",
+    "Offer Link"
+  ],
+  "validations": {
+    "Offer Type": ["CDI", "CDD / Freelance", "Stage Pré-embauche", "Stage PFE", "Stage", "Candidature spontanée"],
+    "Domain": ["AI / GenAI / Data", "Full Stack / Dev", "Hybrid (AI + Full Stack)", "Other"],
+    "Platform": ["Stagiaires.ma", "LinkedIn", "Indeed", "Email / Direct"],
+    "Status": ["En attente", "Action Required", "Viewed", "Interview", "Offer", "Rejected"]
+  }
+}
